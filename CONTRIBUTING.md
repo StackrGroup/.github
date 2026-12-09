@@ -21,14 +21,14 @@ l'emporte en cas d'écart.
     que le produit n'a pas encore et qu'une application remplacée avait prend celle-ci pour
     référence. La maquette si le ticket touche un écran.
   - Des dépendances levées (ADR « Accepté » si une décision d'architecture est en jeu), trois
-    jours-homme au plus, ni secret ni donnée client. Un ticket complet qui n'attend que la fusion
-    d'un autre ticket prêt est « prêt après #N » : rien à réécrire, il entre en cadrage et en
-    développement une fois #N fusionné.
+    jours-homme au plus, ni secret ni donnée client. Un ticket complet qui n'attend que d'autres
+    tickets prêts est « prêt après #N » : il entre en cadrage et en développement une fois chacun
+    fermé par une PR fusionnée.
   - Les choix que le PRD tranche, et aucune question ouverte.
   - Un PRD de 50 lignes au plus (cible 30 à 50) : lignes non vides, hors titres du formulaire,
-    liste « Prête » et réponses « Sans objet », une ligne comptant pour une par tranche de 100
-    caractères entamée ; au-delà, le ticket est à découper.
-  - Les cases « Prête » cochées par une personne, jamais par l'agent qui rédige le PRD.
+    liste « Prête » et réponses « Sans objet », « Aucun. » ou « Aucune. » seules, une ligne
+    comptant pour une par tranche de 100 caractères entamée ; au-delà, le ticket est à découper.
+  - Les cases « Prête » cochées par une personne, jamais par un agent.
 - Dans un dépôt équipé de la fabrique IA, l'étiquette `claude`, posée par une personne qui a le
   droit d'écriture, confie l'issue à la fabrique : Claude ouvre une pull request en brouillon, ou
   répond par des questions si l'issue n'est pas prête. Claude ne fusionne jamais. Poser l'étiquette,
