@@ -17,12 +17,18 @@ l'emporte en cas d'écart.
     `Là où <option>, …` ou `L'application doit …`, dont au moins un `Si …, alors …` d'erreur ou de
     refus.
   - Le hors-scope, y compris ce qui doit rester identique.
-  - Le comportement de l'application remplacée s'il y en a une, la maquette si le ticket touche un
-    écran.
+  - Le comportement existant que le ticket change, lu dans le code et ses tests ; un comportement
+    que le produit n'a pas encore et qu'une application remplacée avait prend celle-ci pour
+    référence. La maquette si le ticket touche un écran.
   - Des dépendances levées (ADR « Accepté » si une décision d'architecture est en jeu), trois
-    jours-homme au plus, ni secret ni donnée client.
-  - Un PRD de 50 lignes de Markdown au plus (cible 30 à 50), hors titres du formulaire et réponses
-    « Sans objet » ; au-delà, le ticket est à découper.
+    jours-homme au plus, ni secret ni donnée client. Un ticket complet qui n'attend que la fusion
+    d'un autre ticket prêt est « prêt après #N » : rien à réécrire, il entre en cadrage et en
+    développement une fois #N fusionné.
+  - Les choix que le PRD tranche, et aucune question ouverte.
+  - Un PRD de 50 lignes au plus (cible 30 à 50) : lignes non vides, hors titres du formulaire,
+    liste « Prête » et réponses « Sans objet », une ligne comptant pour une par tranche de 100
+    caractères entamée ; au-delà, le ticket est à découper.
+  - Les cases « Prête » cochées par une personne, jamais par l'agent qui rédige le PRD.
 - Dans un dépôt équipé de la fabrique IA, l'étiquette `claude`, posée par une personne qui a le
   droit d'écriture, confie l'issue à la fabrique : Claude ouvre une pull request en brouillon, ou
   répond par des questions si l'issue n'est pas prête. Claude ne fusionne jamais. Poser l'étiquette,
