@@ -71,8 +71,8 @@ Le [modèle de PR](pull_request_template.md) sert deux lecteurs : le développeu
 la QA qui recette le ticket. Une section sans objet le dit (« aucune », « sans objet ») au lieu d'être
 supprimée.
 
-- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le test Xray qui le
-  décrit (sans objet pour une issue « Spec ») et le test automatisé qui le joue (toujours exigé). La
+- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le cas de test Squash TM
+  qui le décrit (sans objet pour une issue « Spec ») et le test automatisé qui le joue (toujours exigé). La
   vérification manuelle dit ce qui a été joué, où et avec quelles données.
   Captures avant et après dès qu'un écran change, sans donnée client.
 - **Recette** : de quoi rejouer le comportement en recette sans lire le code : prérequis, données,
@@ -82,11 +82,13 @@ supprimée.
   d'un autre, et toute migration de base s'applique à tous les tenants. Une rupture de compatibilité
   se déclare aussi dans le commit (`!` et `BREAKING CHANGE:`), ce qui fixe la version majeure.
 - **Non-régression** : l'auteur, qui connaît le code touché, liste les parcours existants qu'il a pu
-  affecter indirectement (composant, service, table ou workflow partagés) et les tests Xray à rejouer.
+  affecter indirectement (composant, service, table ou workflow partagés) et les cas de test Squash TM à
+  rejouer.
   La QA complète en recette. « Aucune » n'est valable que si la PR ne touche rien de partagé.
 
-Un ticket n'est **terminé** qu'une fois mergé, couvert par des tests automatisés sur ses critères
-d'acceptation, et validé par la QA en recette.
+Un ticket est **terminé** une fois mergé sur `main`, couvert par des tests automatisés sur ses
+critères d'acceptation : il passe alors en Terminé. La QA le recette ensuite sans le bloquer ; un
+défaut trouvé en recette devient un bug rattaché au ticket.
 
 ## Versions et publication
 
