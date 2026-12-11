@@ -12,18 +12,20 @@
 
 ## Vérifications faites
 
-<!-- Ce que l'auteur a déjà vérifié, pour que la revue ne le refasse pas. -->
+<!-- Ce que l'auteur a déjà vérifié, pour que la revue ne le refasse pas.
+     Scénario Squash TM : seulement si le critère touche un parcours critique (test E2E), « — » sinon. -->
 
-| Critère d'acceptation | Test Xray | Test automatisé                                  |
-| --------------------- | --------- | ------------------------------------------------ |
-| CA1 — …               |           | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
+| Critère d'acceptation | Scénario Squash TM | Test automatisé                                  |
+| --------------------- | ------------------ | ------------------------------------------------ |
+| CA1 — …               | —                  | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
 
 - Vérification manuelle : <!-- parcours joué, où (local, pile Docker), avec quelles données ; « aucune » sinon -->
 - Captures avant / après : <!-- dès qu'un écran change, avec le lien Figma ou Storybook de référence -->
 
 ## Recette
 
-<!-- Pour la QA : prérequis, données, étapes pour constater le comportement en recette.
+<!-- Pour le PO, qui accepte le ticket, et la QA, qui l'explore : prérequis, données, étapes pour
+     constater le comportement en recette.
      « Sans objet » si rien n'est observable (outillage, refactorisation). -->
 
 ## Impacts
@@ -41,12 +43,12 @@
 - [ ] Écart volontaire avec le comportement de l'application que le produit remplace :
 - [ ] Dépendance ajoutée, ou montée de version majeure :
 
-**Non-régression** : <!-- Parcours ou modules existants touchés indirectement, et les tests Xray (clés ou plan
-de test) que la QA rejoue au-delà du ticket. « Aucune » si la PR est isolée. -->
+**Non-régression** : <!-- Parcours ou modules existants touchés indirectement, et les tests E2E ou
+scénarios Squash TM qui les couvrent. « Aucune » si la PR est isolée. -->
 
 ## Definition of Done
 
-- [ ] Chaque critère d'acceptation est couvert par un test automatisé, rattaché à son test Xray (sans objet pour une issue « Spec »).
+- [ ] Chaque critère d'acceptation est couvert par un test automatisé. S'il touche un parcours critique, son test E2E est dans la PR ou dans une tâche liée, à fermer dans le sprint.
 - [ ] Chaque remarque de CodeRabbit est corrigée ou justifiée dans la PR.
 - [ ] Le contexte du module, et l'ADR s'il y a lieu, sont à jour si le comportement change en profondeur.
 - [ ] Aucun secret ni donnée client, y compris dans les fixtures et les captures.
