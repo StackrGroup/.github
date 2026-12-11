@@ -71,9 +71,9 @@ Le [modèle de PR](pull_request_template.md) sert deux lecteurs : le développeu
 la QA qui recette le ticket. Une section sans objet le dit (« aucune », « sans objet ») au lieu d'être
 supprimée.
 
-- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le cas de test Squash TM
-  qui le décrit (sans objet pour une issue « Spec ») et le test automatisé qui le joue (toujours exigé). La
-  vérification manuelle dit ce qui a été joué, où et avec quelles données.
+- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le test automatisé qui
+  le prouve (toujours exigé). Si la story touche un parcours critique, son test E2E et la référence de
+  son scénario Squash TM. La vérification manuelle dit ce qui a été joué, où et avec quelles données.
   Captures avant et après dès qu'un écran change, sans donnée client.
 - **Recette** : de quoi rejouer le comportement en recette sans lire le code : prérequis, données,
   étapes.
@@ -87,7 +87,8 @@ supprimée.
   La QA complète en recette. « Aucune » n'est valable que si la PR ne touche rien de partagé.
 
 Un ticket est **terminé** une fois mergé sur `main`, couvert par des tests automatisés sur ses
-critères d'acceptation : il passe alors en Terminé. La QA le recette ensuite sans le bloquer ; un
+critères d'acceptation, avec le test E2E d'un parcours critique dans la PR ou dans une tâche liée à
+fermer dans le sprint : il passe alors en Terminé. La recette a lieu ensuite, sans le bloquer ; un
 défaut trouvé en recette devient un bug rattaché au ticket.
 
 ## Versions et publication

@@ -14,10 +14,11 @@
 
 <!-- Ce que l'auteur a déjà vérifié, pour que la revue ne le refasse pas. -->
 
-| Critère d'acceptation | Cas Squash TM | Test automatisé                                  |
-| --------------------- | ------------- | ------------------------------------------------ |
-| CA1 — …               |               | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
+| Critère d'acceptation | Test automatisé                                  |
+| --------------------- | ------------------------------------------------ |
+| CA1 — …               | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
 
+- Scénario E2E : <!-- si la story touche un parcours critique : son test E2E et la référence de son scénario Squash TM ; « sans objet » sinon -->
 - Vérification manuelle : <!-- parcours joué, où (local, pile Docker), avec quelles données ; « aucune » sinon -->
 - Captures avant / après : <!-- dès qu'un écran change, avec le lien Figma ou Storybook de référence -->
 
@@ -46,7 +47,7 @@
 
 ## Definition of Done
 
-- [ ] Chaque critère d'acceptation est couvert par un test automatisé, rattaché à son cas de test Squash TM (sans objet pour une issue « Spec »).
+- [ ] Chaque critère d'acceptation est couvert par un test automatisé ; si la story touche un parcours critique, son test E2E est dans la PR ou dans une tâche liée à fermer dans le sprint.
 - [ ] Chaque remarque de CodeRabbit est corrigée ou justifiée dans la PR.
 - [ ] Le contexte du module, et l'ADR s'il y a lieu, sont à jour si le comportement change en profondeur.
 - [ ] Aucun secret ni donnée client, y compris dans les fixtures et les captures.
