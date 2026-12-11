@@ -52,8 +52,9 @@ body:
     attributes:
       label: Comportement existant
       description: >-
-        Application remplacée, s'il y en a une : son comportement (lien), reproduit ou écart justifié.
-        « Sans objet » sinon.
+        Ce que fait aujourd'hui le produit là où le ticket le change (code, tests), gardé ou changé.
+        Un comportement que le produit n'a pas encore et qu'une application remplacée avait : celui de
+        cette application (lien), reproduit ou écart justifié. « Sans objet » pour un ajout qui ne touche rien d'existant.
     validations:
       required: true
 
@@ -61,7 +62,9 @@ body:
     id: mockup
     attributes:
       label: Maquette
-      description: Lien Figma ou Storybook si un écran change ; « Sans objet » sinon.
+      description: >-
+        Lien Figma ou Storybook si un écran change (un élément visible s'ajoute, disparaît ou se
+        déplace) ; « Sans objet » sinon.
     validations:
       required: true
 
@@ -73,14 +76,34 @@ body:
     validations:
       required: true
 
+  - type: textarea
+    id: choices
+    attributes:
+      label: Choix retenus
+      description: Ce que le besoin ne tranchait pas et que le PRD tranche, une ligne par choix, ou « Aucun. ».
+      placeholder: Aucun.
+    validations:
+      required: true
+
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Questions ouvertes
+      description: Une question par ligne, ou « Aucune. » ; une question ouverte rend l'issue non prête.
+      placeholder: Aucune.
+    validations:
+      required: true
+
   - type: checkboxes
     id: ready
     attributes:
       label: Prête
-      description: Une issue qui ne coche pas tout reste possible, mais n'est pas encore prête.
+      description: >-
+        Une issue qui ne coche pas tout reste possible, mais n'est pas encore prête. Une personne coche,
+        jamais un agent.
       options:
-        - label: Les dépendances sont levées (ADR « Accepté »).
+        - label: "Les dépendances sont levées (ADR « Accepté »), ou il ne reste que d'autres tickets prêts, à livrer avant : « prêt après #N »."
         - label: Tient en trois jours-homme au plus.
-        - label: "Le PRD tient en 50 lignes de Markdown au plus (cible 30 à 50), hors titres du formulaire et réponses « Sans objet »."
+        - label: Le PRD tient en 50 lignes au plus (cible 30 à 50), comptées comme le dit CONTRIBUTING.md.
         - label: Ne contient ni secret ni donnée client, y compris dans les exemples et les captures.
           required: true
