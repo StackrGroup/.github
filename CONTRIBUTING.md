@@ -16,6 +16,8 @@ l'emporte en cas d'écart.
     `Quand <événement>, l'application <réponse>`, `Tant que <état>, …`, `Si <condition>, alors …`,
     `Là où <option>, …` ou `L'application doit …`, dont au moins un `Si …, alors …` d'erreur ou de
     refus.
+  - Le niveau de test de chaque critère : unitaire, intégration ou E2E. Si le ticket touche un
+    parcours critique, son scénario E2E en Gherkin, revu par la QA.
   - Le hors-scope, y compris ce qui doit rester identique.
   - Le comportement de l'application remplacée s'il y en a une, la maquette si le ticket touche un
     écran.
