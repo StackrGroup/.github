@@ -12,13 +12,13 @@
 
 ## Vérifications faites
 
-<!-- Ce que l'auteur a déjà vérifié, pour que la revue ne le refasse pas.
-     Scénario Squash TM : seulement si le critère touche un parcours critique (test E2E), « — » sinon. -->
+<!-- Ce que l'auteur a déjà vérifié, pour que la revue ne le refasse pas. -->
 
-| Critère d'acceptation | Scénario Squash TM | Test automatisé                                  |
-| --------------------- | ------------------ | ------------------------------------------------ |
-| CA1 — …               | —                  | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
+| Critère d'acceptation | Test automatisé                                  |
+| --------------------- | ------------------------------------------------ |
+| CA1 — …               | `Classe.Méthode` ou `fichier.spec.ts` › scénario |
 
+- Scénario E2E : <!-- si la story touche un parcours critique : son test E2E et la référence de son scénario Squash TM ; « sans objet » sinon -->
 - Vérification manuelle : <!-- parcours joué, où (local, pile Docker), avec quelles données ; « aucune » sinon -->
 - Captures avant / après : <!-- dès qu'un écran change, avec le lien Figma ou Storybook de référence -->
 

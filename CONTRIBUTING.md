@@ -72,8 +72,9 @@ relit le code, puis la recette, par le PO qui accepte le ticket et la QA qui l'e
 sans objet le dit (« aucune », « sans objet ») au lieu d'être supprimée.
 
 - **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le test automatisé
-  qui le joue (toujours exigé) et, s'il touche un parcours critique, son scénario Squash TM. La
-  vérification manuelle dit ce qui a été joué, où et avec quelles données.
+  qui le joue (toujours exigé). Si la story touche un parcours critique, la ligne « Scénario E2E »
+  donne son test E2E et la référence de son scénario Squash TM. La vérification manuelle dit ce qui
+  a été joué, où et avec quelles données.
   Captures avant et après dès qu'un écran change, sans donnée client.
 - **Recette** : de quoi rejouer le comportement en recette sans lire le code : prérequis, données,
   étapes.
