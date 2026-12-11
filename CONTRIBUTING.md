@@ -67,12 +67,12 @@ fabrique) en répond, la fusionne, et demande un relecteur quand le risque l'exi
 
 ## Rédiger la PR
 
-Le [modèle de PR](pull_request_template.md) sert deux lecteurs : le développeur qui relit le code, puis
-la QA qui recette le ticket. Une section sans objet le dit (« aucune », « sans objet ») au lieu d'être
-supprimée.
+Le [modèle de PR](pull_request_template.md) sert à deux moments : la revue, par le développeur qui
+relit le code, puis la recette, par le PO qui accepte le ticket et la QA qui l'explore. Une section
+sans objet le dit (« aucune », « sans objet ») au lieu d'être supprimée.
 
-- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le test Xray qui le
-  décrit (sans objet pour une issue « Spec ») et le test automatisé qui le joue (toujours exigé). La
+- **Vérifications faites** : une ligne par critère d'acceptation du ticket, avec le test automatisé
+  qui le joue (toujours exigé) et, s'il touche un parcours critique, son scénario Squash TM. La
   vérification manuelle dit ce qui a été joué, où et avec quelles données.
   Captures avant et après dès qu'un écran change, sans donnée client.
 - **Recette** : de quoi rejouer le comportement en recette sans lire le code : prérequis, données,
@@ -82,11 +82,13 @@ supprimée.
   d'un autre, et toute migration de base s'applique à tous les tenants. Une rupture de compatibilité
   se déclare aussi dans le commit (`!` et `BREAKING CHANGE:`), ce qui fixe la version majeure.
 - **Non-régression** : l'auteur, qui connaît le code touché, liste les parcours existants qu'il a pu
-  affecter indirectement (composant, service, table ou workflow partagés) et les tests Xray à rejouer.
-  La QA complète en recette. « Aucune » n'est valable que si la PR ne touche rien de partagé.
+  affecter indirectement (composant, service, table ou workflow partagés) et les tests E2E ou
+  scénarios Squash TM qui les couvrent. « Aucune » n'est valable que si la PR ne touche rien de
+  partagé.
 
-Un ticket n'est **terminé** qu'une fois mergé, couvert par des tests automatisés sur ses critères
-d'acceptation, et validé par la QA en recette.
+Un ticket est **terminé** une fois mergé, la CI verte et ses critères d'acceptation couverts par des
+tests automatisés. La recette suit sans bloquer : le PO accepte le ticket, la QA l'explore, et un
+défaut trouvé devient un bug rattaché au ticket.
 
 ## Versions et publication
 
