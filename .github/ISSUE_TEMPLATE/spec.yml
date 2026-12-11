@@ -40,6 +40,18 @@ body:
       required: true
 
   - type: textarea
+    id: test-levels
+    attributes:
+      label: Niveaux de test
+      description: |
+        Pour chaque critère, son niveau de test : unitaire, intégration ou E2E.
+        Si le ticket touche un parcours critique, son scénario E2E en Gherkin
+        (« Étant donné… Quand… Alors… »), revu par la QA.
+      placeholder: "- CA1 — unitaire"
+    validations:
+      required: true
+
+  - type: textarea
     id: out-of-scope
     attributes:
       label: Hors-scope
