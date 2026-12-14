@@ -30,6 +30,11 @@ l'emporte en cas d'écart.
   répond par des questions si l'issue n'est pas prête. Claude ne fusionne jamais. Poser l'étiquette,
   c'est répondre du contenu de l'issue telle qu'elle est, même écrite par quelqu'un d'autre : la
   relire avant. Qui la pose devient propriétaire de la pull request, comme s'il en était l'auteur.
+- Un point que le ticket ne tranche pas se tranche seul si le choix est **réversible** : l'annuler
+  ne perd aucune donnée, ne demande de prévenir personne, et rien n'en est déjà sorti (document
+  émis, chiffre communiqué, accès ouvert). Le choix va dans la description de la PR ; s'il change une
+  règle métier, sa page de requirements est corrigée, et le travail repart d'elle. Sinon, la question
+  va au PM ou au PO.
 - Installation locale : voir le README du dépôt.
 
 ## Branches et commits
